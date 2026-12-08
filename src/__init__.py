@@ -1,0 +1,1 @@
+"""Ambient email agent package."""

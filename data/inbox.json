@@ -1,0 +1,44 @@
+[
+  {
+    "id": "e1",
+    "from": "Ana Torres <ana.torres@example.com>",
+    "to": "user@example.com",
+    "subject": "Revisión del informe de comisionado",
+    "body": "Hola, ¿podrías revisar el informe de comisionado de la planta antes del viernes? Necesito tu visto bueno para enviarlo al cliente. Gracias, Ana"
+  },
+  {
+    "id": "e2",
+    "from": "Newsletter <news@example-tech.com>",
+    "to": "user@example.com",
+    "subject": "Las 10 tendencias de IA de esta semana",
+    "body": "Descubre las novedades de la semana en inteligencia artificial. Si no quieres recibir más correos, date de baja."
+  },
+  {
+    "id": "e3",
+    "from": "Carlos Gómez <carlos.gomez@example.com>",
+    "to": "user@example.com",
+    "subject": "Reunión para el proyecto de automatización",
+    "body": "Hola, ¿podemos reunirnos 30 minutos el martes o el miércoles para revisar el controlador? Dime qué hueco te viene bien."
+  },
+  {
+    "id": "e4",
+    "from": "Sistema de Monitorización <alerts@example.com>",
+    "to": "user@example.com",
+    "subject": "Alerta: uso de disco al 91% en el servidor srv-01",
+    "body": "El volumen principal del servidor srv-01 ha superado el 90% de ocupación. No requiere acción inmediata."
+  },
+  {
+    "id": "e5",
+    "from": "Laura Martín <laura.martin@example.com>",
+    "to": "user@example.com",
+    "subject": "Pregunta rápida sobre la API",
+    "body": "Hola, ¿la API de ingesta acepta PDF escaneados o solo texto? Gracias."
+  },
+  {
+    "id": "e6",
+    "from": "Facturación <billing@example-saas.com>",
+    "to": "user@example.com",
+    "subject": "Su factura de noviembre está disponible",
+    "body": "Su factura mensual ya está disponible en el portal de clientes."
+  }
+]

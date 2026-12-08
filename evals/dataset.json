@@ -1,0 +1,95 @@
+[
+  {
+    "email": {
+      "from": "Ana Torres <ana.torres@example.com>",
+      "subject": "Revisión del informe",
+      "body": "¿Puedes revisar el informe antes del viernes y darme tu visto bueno?"
+    },
+    "triage": "respond",
+    "expected_tool": "write_email"
+  },
+  {
+    "email": {
+      "from": "Newsletter <news@example-tech.com>",
+      "subject": "Tendencias de la semana",
+      "body": "Novedades de la semana. Darse de baja aquí."
+    },
+    "triage": "ignore",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "Carlos Gómez <carlos.gomez@example.com>",
+      "subject": "Reunión del proyecto",
+      "body": "¿Nos reunimos 30 minutos el martes o el miércoles para revisar el controlador?"
+    },
+    "triage": "respond",
+    "expected_tool": "schedule_meeting"
+  },
+  {
+    "email": {
+      "from": "Monitorización <alerts@example.com>",
+      "subject": "Disco al 91% en srv-01",
+      "body": "El volumen supera el 90%. No requiere acción inmediata."
+    },
+    "triage": "notify",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "Laura Martín <laura.martin@example.com>",
+      "subject": "Pregunta sobre la API",
+      "body": "¿La API de ingesta acepta PDF escaneados o solo texto?"
+    },
+    "triage": "respond",
+    "expected_tool": "Question"
+  },
+  {
+    "email": {
+      "from": "Facturación <billing@example-saas.com>",
+      "subject": "Factura de noviembre",
+      "body": "Su factura mensual ya está disponible en el portal."
+    },
+    "triage": "notify",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "Promo <deals@example-shop.com>",
+      "subject": "50% de descuento solo hoy",
+      "body": "Aprovecha nuestras ofertas exclusivas."
+    },
+    "triage": "ignore",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "Marta Ruiz <marta.ruiz@example.com>",
+      "subject": "Llamada con el cliente",
+      "body": "El cliente quiere una llamada de 45 minutos esta semana para ver la demo. ¿Puedes proponer un hueco?"
+    },
+    "triage": "respond",
+    "expected_tool": [
+      "schedule_meeting",
+      "write_email"
+    ]
+  },
+  {
+    "email": {
+      "from": "GitHub <noreply@github.example>",
+      "subject": "Nuevo inicio de sesión",
+      "body": "Se detectó un inicio de sesión desde un dispositivo nuevo. Si fuiste tú, ignora este mensaje."
+    },
+    "triage": "notify",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "Pedro Sanz <pedro.sanz@example.com>",
+      "subject": "Documentación del despliegue",
+      "body": "¿Me puedes enviar el enlace a la documentación del despliegue de agentes?"
+    },
+    "triage": "respond",
+    "expected_tool": "Question"
+  }
+]
