@@ -1,0 +1,28 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Runtime data written by the agent
+data/outbox.json
+data/calendar.json
+data/memory.json
+evals/_eval_memory.json
+evals/results.json
+
+# Web
+node_modules/
+.next/
+web/next-env.d.ts
+web/test-results/
+web/playwright-report/
+web/blob-report/
+web/playwright/.cache/
+*.tsbuildinfo

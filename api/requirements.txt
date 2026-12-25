@@ -1,0 +1,7 @@
+# Web API (also installs the agent's own dependencies)
+fastapi==0.168.4
+uvicorn[standard]==0.58.0
+langgraph==1.3.6
+langchain-core==1.9.6
+langchain-openai==1.8.11
+pydantic==2.14.4

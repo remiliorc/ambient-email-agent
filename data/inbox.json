@@ -1,0 +1,44 @@
+[
+  {
+    "id": "e1",
+    "from": "User 1 <user1@example.com>",
+    "to": "user@example.com",
+    "subject": "Review of the commissioning report",
+    "body": "Hi, could you review the plant commissioning report before Friday? I need your sign-off to send it to the client. Thanks, User 1"
+  },
+  {
+    "id": "e2",
+    "from": "Newsletter <news@example.org>",
+    "to": "user@example.com",
+    "subject": "This week's top 10 AI trends",
+    "body": "Discover this week's news in artificial intelligence. If you no longer want to receive these emails, unsubscribe."
+  },
+  {
+    "id": "e3",
+    "from": "User 2 <user2@example.com>",
+    "to": "user@example.com",
+    "subject": "Meeting about the automation project",
+    "body": "Hi, can we meet for 30 minutes on Tuesday or Wednesday to review the controller? Let me know which slot works for you. Thanks, User 2"
+  },
+  {
+    "id": "e4",
+    "from": "Monitoring <alerts@example.com>",
+    "to": "user@example.com",
+    "subject": "Alert: disk usage at 91% on server srv-01",
+    "body": "The main volume on server srv-01 has exceeded 90% usage. No immediate action required."
+  },
+  {
+    "id": "e5",
+    "from": "User 3 <user3@example.com>",
+    "to": "user@example.com",
+    "subject": "Quick question about the API",
+    "body": "Hi, does the ingestion API accept scanned PDFs or only text? Thanks, User 3"
+  },
+  {
+    "id": "e6",
+    "from": "Billing <billing@example.net>",
+    "to": "user@example.com",
+    "subject": "Your November invoice is available",
+    "body": "Your monthly invoice is now available in the customer portal."
+  }
+]

@@ -1,0 +1,95 @@
+[
+  {
+    "email": {
+      "from": "User 1 <user1@example.com>",
+      "subject": "Report review",
+      "body": "Can you review the report before Friday and give me your sign-off?"
+    },
+    "triage": "respond",
+    "expected_tool": "write_email"
+  },
+  {
+    "email": {
+      "from": "Newsletter <news@example.org>",
+      "subject": "This week's trends",
+      "body": "This week's news. Unsubscribe here."
+    },
+    "triage": "ignore",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "User 2 <user2@example.com>",
+      "subject": "Project meeting",
+      "body": "Shall we meet for 30 minutes on Tuesday or Wednesday to review the controller?"
+    },
+    "triage": "respond",
+    "expected_tool": "schedule_meeting"
+  },
+  {
+    "email": {
+      "from": "Monitoring <alerts@example.com>",
+      "subject": "Disk at 91% on srv-01",
+      "body": "The volume is above 90%. No immediate action required."
+    },
+    "triage": "notify",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "User 3 <user3@example.com>",
+      "subject": "Question about the API",
+      "body": "Does the ingestion API accept scanned PDFs or only text?"
+    },
+    "triage": "respond",
+    "expected_tool": "Question"
+  },
+  {
+    "email": {
+      "from": "Billing <billing@example.net>",
+      "subject": "November invoice",
+      "body": "Your monthly invoice is now available in the portal."
+    },
+    "triage": "notify",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "Promotions <deals@example.org>",
+      "subject": "50% off today only",
+      "body": "Take advantage of our exclusive offers."
+    },
+    "triage": "ignore",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "User 4 <user4@example.com>",
+      "subject": "Call with the client",
+      "body": "The client wants a 45-minute call this week to see the demo. Can you propose a slot?"
+    },
+    "triage": "respond",
+    "expected_tool": [
+      "schedule_meeting",
+      "write_email"
+    ]
+  },
+  {
+    "email": {
+      "from": "Code Host <noreply@example.net>",
+      "subject": "New sign-in",
+      "body": "A sign-in from a new device was detected. If this was you, ignore this message."
+    },
+    "triage": "notify",
+    "expected_tool": null
+  },
+  {
+    "email": {
+      "from": "User 5 <user5@example.com>",
+      "subject": "Deployment documentation",
+      "body": "Can you send me the link to the agent deployment documentation?"
+    },
+    "triage": "respond",
+    "expected_tool": "Question"
+  }
+]
